@@ -1,0 +1,35 @@
+{
+    "nav": {
+        "home": "Accueil",
+        "about": "À Propos",
+        "sectors": "Secteurs",
+        "products": "Produits",
+        "why_us": "Pourquoi Nous",
+        "contact": "Contact"
+    },
+    "hero": {
+        "title1": "TECHNOPROD",
+        "title2": "Solutions Textiles Techniques",
+        "title3": "pour Industries Stratégiques",
+        "subtitle": "Fabrication textile haute performance pour les secteurs de la Défense, de l'Aéronautique, de la Protection Incendie et du Médical.",
+        "cta": "Demander Information"
+    },
+    "sectors": {
+        "defense": {
+            "title": "Défense & Militaire",
+            "desc": "Équipements tactiques durables et solutions textiles spécialisées prêtes pour la mission."
+        },
+        "aero": {
+            "title": "Aéronautique",
+            "desc": "Composants textiles de précision et systèmes de protection pour l'industrie aérospatiale."
+        },
+        "fire": {
+            "title": "Protection Incendie",
+            "desc": "Tissus avancés résistants à la chaleur et ingénierie textile de sécurité critique."
+        },
+        "medical": {
+            "title": "Secteur Médical",
+            "desc": "Troousses médicales spécialisées et solutions de santé haute performance."
+        }
+    }
+}
